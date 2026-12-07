@@ -48,12 +48,12 @@ HTML, CSS, JavaScript, Firebase Authentication, Cloud Firestore, GitHub Pages.
 
 **Accueil**
 
-![Accueil](accueil.png)
+![Accueil](captures/accueil.png)
 
 **Collection**
 
-![Collection](collection.png)
+![Collection](captures/collection.png)
 
 **Connexion administrateur**
 
-![Connexion administrateur](connexion-admin.png)
+![Connexion administrateur](captures/connexion-admin.png)
